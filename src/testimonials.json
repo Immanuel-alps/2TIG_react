@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "Andi Wijaya", "comment": "Makanannya luar biasa enak!", "rating": 5 },
+  { "id": 2, "name": "Siska Putri", "comment": "Pengiriman sangat cepat dan higienis.", "rating": 5 },
+  { "id": 3, "name": "Budi Santoso", "comment": "Menu organiknya sangat segar.", "rating": 4 },
+  { "id": 4, "name": "Lina Marlina", "comment": "Pelayanan pelanggan sangat ramah.", "rating": 5 },
+  { "id": 5, "name": "Rizky Fauzi", "comment": "Harga sebanding dengan kualitas bintang lima.", "rating": 5 }
+]
